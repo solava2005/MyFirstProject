@@ -1,4 +1,2 @@
 Hello, this is 
 my first Git project!
-hi how are you
-sulafah
